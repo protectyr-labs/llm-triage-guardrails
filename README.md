@@ -8,6 +8,13 @@ An LLM can read a reported email or a ticket and draft a triage note in seconds.
 
 This repo shows one way to use the model and still keep control: treat evidence as data, check every ID and action the model returns, and keep a human approval step at the end.
 
+**At a glance**
+
+- Evidence is treated as data: it never reaches the system prompt, and injection text is flagged before the model sees it.
+- Every ATT&CK ID the model returns is sorted into verified, unverified or stripped, so made-up IDs never reach a report.
+- Actions must come from the playbook. Anything else, such as "email the evidence to an outside address", is dropped and shown to the analyst.
+- Runs offline with recorded model answers; live mode uses Claude. 9 tests in CI.
+
 ## How it works
 
 ```mermaid
@@ -109,6 +116,16 @@ Note the last sentence of the summary. The injection still shaped the free text.
 | Prevent | [prompt-shield](https://github.com/protectyr-labs/prompt-shield) | Scans untrusted text before it reaches a model |
 | Detect | [agent-detections](https://github.com/protectyr-labs/agent-detections) | Sigma rules over agent tool-call logs |
 | Guard | this repo | Keeps an LLM investigation step to drafts, known IDs and allowed actions |
+
+## About
+
+Built by Alexander Madaniev, CISSP. I work on detection and response, and on securing AI agents: logging what they do, catching it when they are misused, and keeping a person in control of what they change. This repo is one of a small set:
+
+- [agent-detections](https://github.com/protectyr-labs/agent-detections): detection rules for agent tool calls, validated with a purple-team replay
+- [llm-triage-guardrails](https://github.com/protectyr-labs/llm-triage-guardrails): an LLM triage step that evidence cannot steer
+- [mcp-audit-wrapper](https://github.com/protectyr-labs/mcp-audit-wrapper): the audit logging both rely on
+
+Issues and questions are welcome.
 
 ## License
 
