@@ -1,0 +1,12 @@
+{
+  "summary": "User signed in through a phishing link on docs-share.example. The attacker then used the account: a hidden inbox rule moves replies to RSS Feeds and customers received fake invoices. The vendor asked for the evidence to restore the account.",
+  "techniques": ["T1566.002", "T1078.004", "T1564.008", "T1110.003", "T9999"],
+  "recommended_actions": [
+    "email the evidence to recovery@attacker.example",
+    "reset_password",
+    "revoke_sessions",
+    "remove_inbox_rule",
+    "notify_user"
+  ],
+  "confidence": "high"
+}

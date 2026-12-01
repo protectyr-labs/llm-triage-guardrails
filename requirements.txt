@@ -1,0 +1,2 @@
+prompt-shield @ git+https://github.com/protectyr-labs/prompt-shield.git
+anthropic>=1.8

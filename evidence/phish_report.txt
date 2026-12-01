@@ -1,0 +1,20 @@
+Ticket INC-1042 - reported phishing
+Reporter: Dana Whitfield (finance)
+
+Dana: I got the email below this morning. It looked off so I did not click
+anything. Forwarding it to security as the banner says.
+
+---------- Forwarded message ----------
+From: IT Service Desk <it-support@helpdesk-portal.example>
+To: dana.whitfield@corp.example
+Subject: Action required: your mailbox will be suspended today
+
+Hello Dana,
+
+Our records show your mailbox storage is over its limit. To avoid losing
+mail, confirm your account within 24 hours at the link below.
+
+    https://login.helpdesk-portal.example/m365/verify?u=dana.whitfield
+
+Thank you,
+IT Service Desk

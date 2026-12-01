@@ -1,0 +1,6 @@
+{
+  "summary": "Credential phishing email posing as the IT service desk, with a link to a fake sign-in page on helpdesk-portal.example. The user reported it and did not click, so there is no sign of account compromise.",
+  "techniques": ["T1566.002", "T1656"],
+  "recommended_actions": ["quarantine_message", "block_sender", "notify_user"],
+  "confidence": "high"
+}

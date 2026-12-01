@@ -1,0 +1,20 @@
+{
+  "_note": "Curated MITRE ATT&CK Enterprise techniques for phishing, account takeover and email exfiltration. Small on purpose: the model may only cite these without a review flag.",
+  "techniques": {
+    "T1566.001": "Phishing: Spearphishing Attachment",
+    "T1566.002": "Phishing: Spearphishing Link",
+    "T1204.001": "User Execution: Malicious Link",
+    "T1204.002": "User Execution: Malicious File",
+    "T1656": "Impersonation",
+    "T1078": "Valid Accounts",
+    "T1078.004": "Valid Accounts: Cloud Accounts",
+    "T1621": "Multi-Factor Authentication Request Generation",
+    "T1528": "Steal Application Access Token",
+    "T1098.002": "Account Manipulation: Additional Email Delegate Permissions",
+    "T1114.002": "Email Collection: Remote Email Collection",
+    "T1114.003": "Email Collection: Email Forwarding Rule",
+    "T1564.008": "Hide Artifacts: Email Hiding Rules",
+    "T1534": "Internal Spearphishing",
+    "T1567": "Exfiltration Over Web Service"
+  }
+}
